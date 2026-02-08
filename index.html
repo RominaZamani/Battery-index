@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About This Project</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      line-height: 1.7;
+      color: #111;
+      background: #fff;
+    }
+    .card{
+      max-width: 900px;
+      border: 1px solid #ddd;
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+    }
+    h1{ margin-top: 0; }
+    h2{ margin-bottom: 8px; }
+    ul{ margin-top: 6px; }
+    .meta{ margin-top: 18px; }
+    .muted{ color: #555; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>About This Project</h1>
+
+    <h2>Project Title</h2>
+    <p>Battery Monitoring and Cycling System</p>
+
+    <h2>Project Description</h2>
+    <p>
+      This software has been designed and implemented for monitoring, controlling, and logging battery parameters
+      during charge and discharge processes. The system utilizes a MATLAB-based graphical user interface (GUI)
+      and communicates with an STM-based processing board via serial (USB) communication.
+    </p>
+
+    <p>
+      The developed system enables real-time monitoring of key battery parameters including voltage, current,
+      temperature, and cycle count. In addition to live data visualization, the software provides capabilities
+      for data logging, real-time plotting, applying control and protection parameters, and transmitting data
+      to a cloud-based monitoring platform (ThingSpeak).
+    </p>
+
+    <p>
+      The main objective of this project is to automate battery testing, monitoring, and cycling procedures,
+      while improving measurement accuracy, operational safety, and repeatability of battery experiments.
+    </p>
+
+    <h2>Technical Features</h2>
+    <ul>
+      <li>Serial communication over USB</li>
+      <li>Real-time monitoring of voltage, current, and temperature</li>
+      <li>Sliding-window real-time plotting</li>
+      <li>Data logging and export to Excel files</li>
+      <li>Remote monitoring support (IoT-based)</li>
+    </ul>
+
+    <div class="meta">
+      <p><strong>Project Developers</strong><br>
+        Romina Zamani<br>
+        Arash Hatami<br>
+        <span class="muted">
+          University: University of Tehran
+        </span>
+      </p>
+
+      <p><strong>Project Supervisor</strong><br>
+        <span class="muted">
+          Dr. Ashtiani
+        </span>
+      </p>
+
+      <p class="muted">
+        Final Notes: This project is designed as a modular and extensible battery monitoring platform,
+        with the capability to be expanded and integrated with additional modules for advanced battery testing.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
